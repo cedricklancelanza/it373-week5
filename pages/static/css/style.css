@@ -1,3 +1,17 @@
 body { font-family: system-ui, Arial, sans-serif; margin: 2rem; }
 nav a { margin-right: .75rem; text-decoration: none; }
 h1 { margin: 0 0 1rem; }
+
+.errorlist {
+    color: red;
+    list-style: none;
+    padding: 0;
+}
+
+input[type="text"], textarea {
+    border: 1px solid #ccc;
+}
+
+input[type="text"].error, textarea.error {
+    border-color: red;
+}
